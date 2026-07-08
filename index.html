@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>AntiPlagueInc</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <h1>AntiPlagueInc</h1>
+    <div id="global-stats"></div>
+    <div id="controls">
+      <button id="btn-pause">Pause</button>
+      <button data-speed="1200">1x</button>
+      <button data-speed="700">2x</button>
+      <button data-speed="300">3x</button>
+    </div>
+  </header>
+  <main id="main">
+    <div id="map-panel">
+      <svg id="map" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid meet"></svg>
+    </div>
+    <aside id="sidebar">
+      <div id="tabs">
+        <button class="tab-btn active" data-tab="region">Region</button>
+        <button class="tab-btn" data-tab="tech">Cure Research</button>
+        <button class="tab-btn" data-tab="pathogen">Pathogen</button>
+        <button class="tab-btn" data-tab="log">Log</button>
+      </div>
+      <div id="tab-region" class="tab-content"></div>
+      <div id="tab-tech" class="tab-content hidden"></div>
+      <div id="tab-pathogen" class="tab-content hidden"></div>
+      <div id="tab-log" class="tab-content hidden"></div>
+    </aside>
+  </main>
+</div>
+<div id="overlay" class="hidden">
+  <div id="overlay-box">
+    <h2 id="overlay-title"></h2>
+    <p id="overlay-text"></p>
+    <button id="btn-restart">Play Again</button>
+  </div>
+</div>
+
+<script src="js/data/regions.js"></script>
+<script src="js/data/techtree.js"></script>
+<script src="js/disease.js"></script>
+<script src="js/world.js"></script>
+<script src="js/player.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
